@@ -92,14 +92,6 @@
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=dhanushkonduru&theme=radical&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=dhanushkonduru&theme=radical&no-frame=true&no-bg=true" alt="GitHub Trophies"/>
-</p>
-
-
 ### 📈 Contribution Metrics
 
 ![Profile Views](https://komarev.com/ghpvc/?username=dhanushkonduru&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
