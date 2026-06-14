@@ -3,7 +3,7 @@
 # Hey there 👋, I'm Dhanush Konduru
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=22C1C3&center=true&vCenter=true&width=900&lines=AI%2FML+%26+Software+Engineer+%7C+VIT+Vellore;LLMs+%7C+RAG+%7C+Agentic+AI+%7C+Backend+%7C+MLOps" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=22C1C3&center=true&vCenter=true&width=900&lines=Building+intelligent+systems+with+LLMs+%26+RAG;Turning+data+into+decisions+with+ML;Shipping+production-grade+AI+%26+backend+systems;Fine-tuning+LLMs+%7C+Designing+Agentic+Workflows" />
 </p>
 
 **Quick Navigation:** [About Me](#-about-me) • [Tech Stack](#-tech-stack--arsenal) • [GitHub Stats](#-github-analytics--statistics) • [Connect](#-lets-connect--collaborate)
