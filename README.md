@@ -1,5 +1,7 @@
 <div align="center">
 
+# Hey there 👋, I'm Dhanush Konduru
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=22C1C3&center=true&vCenter=true&width=900&lines=AI%2FML+Engineer+%7C+Backend+Engineer;LLM+Evaluation+%7C+RAG+Systems+%7C+Agentic+AI;Multi-Tenant+SaaS+%7C+Cloud-Native+Deployments;MLOps+Pipelines+%7C+Fine-Tuning+LLMs+with+LoRA" />
 </p>
