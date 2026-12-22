@@ -46,8 +46,10 @@ Hackathons: 1st at HackX 3.0 (GraVITas'25), jury mention at ICADT'25, 3rd at the
 
 ## Tools
 
-**LLM systems** LangGraph, LangChain, RAGAS, LangSmith<br>
-**Machine learning** PyTorch, Hugging Face, LoRA and QLoRA, scikit-learn, XGBoost, federated learning<br>
-**Backend** Python, Django REST Framework, FastAPI, PostgreSQL, Redis<br>
-**Digital twins and maps** SWMM, GeoPandas, Rasterio, React Three Fiber<br>
-**Shipping** Docker, GitHub Actions, MLflow, AWS, GCP
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" height="26"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" height="26"> <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="HuggingFace" height="26"> <img src="https://img.shields.io/badge/LoRA_Fine--Tuning-FF6D00?style=for-the-badge&amp;logoColor=white" alt="LoRA" height="26"> <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white" alt="Scikit Learn" height="26">
+
+<img src="https://img.shields.io/badge/LangGraph-1A73E8?style=for-the-badge&amp;logoColor=white" alt="LangGraph" height="26"> <img src="https://img.shields.io/badge/LangChain-3B82F6?style=for-the-badge&amp;logoColor=white" alt="LangChain" height="26"> <img src="https://img.shields.io/badge/RAGAS_Eval-16A34A?style=for-the-badge&amp;logoColor=white" alt="RAGAS" height="26"> <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&amp;logoColor=white" alt="FAISS" height="26">
+
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django" height="26"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="26"> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" height="26"> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" height="26">
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" height="26"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=github-actions&amp;logoColor=white" alt="GitHub Actions" height="26"> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazon-aws&amp;logoColor=white" alt="AWS" height="26"> <img src="https://img.shields.io/badge/GCP_Cloud_Run-4285F4?style=for-the-badge&amp;logo=google-cloud&amp;logoColor=white" alt="GCP" height="26">
